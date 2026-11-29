@@ -7,10 +7,9 @@
   "totalFeesPaid": 2.775563405326401,
   "wins": 9,
   "totalSellTrades": 11,
-  "lastPrice": 58361.0,
-  "lastUpdated": "2026-11-29T10:50:15.072111+00:00",
+  "lastPrice": 60583.0,
+  "lastUpdated": "2026-11-29T18:59:27.318888+00:00",
   "priceHistory": [
-    75792.0,
     75889.0,
     75977.0,
     75813.0,
@@ -89,10 +88,10 @@
     59172.0,
     59273.0,
     59313.0,
-    58361.0
+    58361.0,
+    60583.0
   ],
   "priceTimestamps": [
-    "Nov 06 20:34",
     "Nov 07 00:20",
     "Nov 07 06:21",
     "Nov 07 13:23",
@@ -171,7 +170,8 @@
     "Nov 28 13:37",
     "Nov 28 21:21",
     "Nov 29 02:26",
-    "Nov 29 10:50"
+    "Nov 29 10:50",
+    "Nov 29 18:59"
   ],
   "trades": [
     {
@@ -740,9 +740,9 @@
       "totalUSD": 300.0
     },
     "HOLD": {
-      "triggers": 2584
+      "triggers": 2585
     },
-    "runsWithNoTrade": 2584,
-    "totalRuns": 2624
+    "runsWithNoTrade": 2585,
+    "totalRuns": 2625
   }
 }
