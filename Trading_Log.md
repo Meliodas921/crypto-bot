@@ -10508,3 +10508,7 @@
 **[Nov 30 2026 09:54]** | SUI $0.6531 → HOLD | Cash: $7.84 | Holdings: 84.928128 | Portfolio: $63.30 | P&L: $-32.1648 | Fees: $5.5913
 **[Nov 30 2026 09:54]** | SOL $71.3700 → HOLD | Cash: $12.50 | Holdings: 1.125196 | Portfolio: $92.80 | P&L: $-7.5023 | Fees: $4.7704
 **[Nov 30 2026 09:54]** | ZEC $749.2100 → HOLD | Cash: $7.31 | Holdings: 0.267349 | Portfolio: $207.61 | P&L: $107.3077 | Fees: $23.7095
+**[Nov 30 2026 23:06]** | BTC $59448.0000 → HOLD | Cash: $6.26 | Holdings: 0.001245 | Portfolio: $80.27 | P&L: $-7.3442 | Fees: $2.7756
+**[Nov 30 2026 23:06]** | SUI $0.6656 → HOLD | Cash: $7.84 | Holdings: 84.928128 | Portfolio: $64.36 | P&L: $-32.1648 | Fees: $5.5913
+**[Nov 30 2026 23:06]** | SOL $71.9500 → HOLD | Cash: $12.50 | Holdings: 1.125196 | Portfolio: $93.46 | P&L: $-7.5023 | Fees: $4.7704
+**[Nov 30 2026 23:06]** | ZEC $826.6100 → TAKE PROFIT | Cash: $139.56 | Holdings: 0.106940 | Portfolio: $227.96 | P&L: $119.5589 | Fees: $24.0543
