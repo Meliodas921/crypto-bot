@@ -1,16 +1,15 @@
 {
   "coin": "BTC",
-  "cash": 6.256824,
-  "holdings": 0.00124508,
-  "avgBuyPrice": 64252.4289558,
-  "realizedPnl": -7.344176941352311,
-  "totalFeesPaid": 2.775563405326401,
+  "cash": 69.018317,
+  "holdings": 0.0,
+  "avgBuyPrice": 0.0,
+  "realizedPnl": -24.582098320751776,
+  "totalFeesPaid": 2.939168660438401,
   "wins": 9,
-  "totalSellTrades": 11,
-  "lastPrice": 51965.0,
-  "lastUpdated": "2026-12-03T12:35:45.611169+00:00",
+  "totalSellTrades": 12,
+  "lastPrice": 50539.0,
+  "lastUpdated": "2026-12-04T08:09:35.017089+00:00",
   "priceHistory": [
-    75780.0,
     75849.0,
     75878.0,
     74237.0,
@@ -89,10 +88,10 @@
     59448.0,
     61237.0,
     59615.0,
-    51965.0
+    51965.0,
+    50539.0
   ],
   "priceTimestamps": [
-    "Nov 08 07:18",
     "Nov 08 14:24",
     "Nov 08 18:56",
     "Nov 08 22:40",
@@ -171,9 +170,23 @@
     "Nov 30 23:06",
     "Dec 01 11:48",
     "Dec 02 10:09",
-    "Dec 03 12:35"
+    "Dec 03 12:35",
+    "Dec 04 08:09"
   ],
   "trades": [
+    {
+      "ts": "2026-12-04T08:09:35.017089+00:00",
+      "coin": "BTC",
+      "type": "SELL",
+      "coins": 0.00124508,
+      "price": 50539.0,
+      "total": 62.7615,
+      "fee": 0.163605,
+      "pnl": -17.237921,
+      "cash": 69.0183,
+      "source": "BOT",
+      "reason": "STOP LOSS"
+    },
     {
       "ts": "2026-11-17T17:45:15.406105+00:00",
       "coin": "BTC",
@@ -697,14 +710,14 @@
   ],
   "analytics": {
     "dayHigh": 86900.0,
-    "dayLow": 51965.0,
+    "dayLow": 50539.0,
     "sessionStart": 71922.0,
     "totalBuyVolume": 580.0,
-    "totalSellVolume": 486.2568232586736,
+    "totalSellVolume": 549.0183161235616,
     "largestWin": 6.448915358196317,
     "largestLoss": -20.932743585785843,
     "consecutiveWins": 0,
-    "consecutiveLosses": 1,
+    "consecutiveLosses": 2,
     "dailySnapshots": [],
     "strategyAlerts": []
   },
@@ -714,10 +727,10 @@
       "totalUSD": 80.0
     },
     "STOP_LOSS": {
-      "triggers": 2,
+      "triggers": 3,
       "wins": 0,
-      "losses": 2,
-      "totalPnl": -41.42031004558997
+      "losses": 3,
+      "totalPnl": -58.65823142498944
     },
     "TAKE_PROFIT": {
       "triggers": 9,
@@ -743,6 +756,6 @@
       "triggers": 2591
     },
     "runsWithNoTrade": 2591,
-    "totalRuns": 2631
+    "totalRuns": 2632
   }
 }
