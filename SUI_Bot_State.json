@@ -1,16 +1,15 @@
 {
   "coin": "SUI",
-  "cash": 34.943949,
-  "holdings": 35.54424678,
-  "avgBuyPrice": 0.56267897,
+  "cash": 14.943949,
+  "holdings": 72.89928254,
+  "avgBuyPrice": 0.54870225,
   "realizedPnl": -45.05605062799476,
-  "totalFeesPaid": 5.7661398294381865,
+  "totalFeesPaid": 5.818139829438186,
   "wins": 20,
   "totalSellTrades": 26,
-  "lastPrice": 0.561216,
-  "lastUpdated": "2026-12-05T06:07:18.704923+00:00",
+  "lastPrice": 0.534011,
+  "lastUpdated": "2026-12-05T15:36:37.370546+00:00",
   "priceHistory": [
-    0.838809,
     0.825562,
     0.849925,
     0.837818,
@@ -89,10 +88,10 @@
     0.632299,
     0.622626,
     0.556135,
-    0.561216
+    0.561216,
+    0.534011
   ],
   "priceTimestamps": [
-    "Nov 09 01:58",
     "Nov 09 09:35",
     "Nov 09 20:06",
     "Nov 10 02:43",
@@ -171,9 +170,23 @@
     "Dec 04 08:09",
     "Dec 04 16:59",
     "Dec 04 23:46",
-    "Dec 05 06:07"
+    "Dec 05 06:07",
+    "Dec 05 15:36"
   ],
   "trades": [
+    {
+      "ts": "2026-12-05T15:36:37.370546+00:00",
+      "coin": "SUI",
+      "type": "BUY",
+      "coins": 37.35503576,
+      "price": 0.534011,
+      "total": 20,
+      "fee": 0.052,
+      "pnl": null,
+      "cash": 14.9439,
+      "source": "BOT",
+      "reason": "DIP BUY"
+    },
     {
       "ts": "2026-12-05T06:07:18.704923+00:00",
       "coin": "SUI",
@@ -1256,9 +1269,9 @@
   ],
   "analytics": {
     "dayHigh": 1.38,
-    "dayLow": 0.556135,
+    "dayLow": 0.534011,
     "sessionStart": 0.928196,
-    "totalBuyVolume": 1140.0,
+    "totalBuyVolume": 1160.0,
     "totalSellVolume": 1074.9439484160202,
     "largestWin": 7.323973522530473,
     "largestLoss": -22.439570899437115,
@@ -1285,8 +1298,8 @@
       "totalPnl": 68.38033246062733
     },
     "DIP_BUY": {
-      "triggers": 31,
-      "totalUSD": 620.0
+      "triggers": 32,
+      "totalUSD": 640.0
     },
     "MOMENTUM": {
       "triggers": 0,
@@ -1302,6 +1315,6 @@
       "triggers": 2552
     },
     "runsWithNoTrade": 2552,
-    "totalRuns": 2635
+    "totalRuns": 2636
   }
 }
