@@ -1,16 +1,15 @@
 {
   "coin": "BTC",
-  "cash": 29.018317,
-  "holdings": 0.0008286,
-  "avgBuyPrice": 48273.90347501,
+  "cash": 9.018317,
+  "holdings": 0.00127747,
+  "avgBuyPrice": 46967.46449344,
   "realizedPnl": -24.582098320751776,
-  "totalFeesPaid": 3.043168660438401,
+  "totalFeesPaid": 3.095168660438401,
   "wins": 9,
   "totalSellTrades": 12,
-  "lastPrice": 45755.0,
-  "lastUpdated": "2026-12-04T23:46:15.535212+00:00",
+  "lastPrice": 44440.0,
+  "lastUpdated": "2026-12-05T06:07:18.703581+00:00",
   "priceHistory": [
-    74237.0,
     75145.0,
     74189.0,
     74861.0,
@@ -89,10 +88,10 @@
     51965.0,
     50539.0,
     50806.0,
-    45755.0
+    45755.0,
+    44440.0
   ],
   "priceTimestamps": [
-    "Nov 08 22:40",
     "Nov 09 01:58",
     "Nov 09 09:35",
     "Nov 09 20:06",
@@ -171,9 +170,23 @@
     "Dec 03 12:35",
     "Dec 04 08:09",
     "Dec 04 16:59",
-    "Dec 04 23:46"
+    "Dec 04 23:46",
+    "Dec 05 06:07"
   ],
   "trades": [
+    {
+      "ts": "2026-12-05T06:07:18.703581+00:00",
+      "coin": "BTC",
+      "type": "BUY",
+      "coins": 0.00044887,
+      "price": 44440.0,
+      "total": 20,
+      "fee": 0.052,
+      "pnl": null,
+      "cash": 9.0183,
+      "source": "BOT",
+      "reason": "DIP BUY"
+    },
     {
       "ts": "2026-12-04T23:46:15.535212+00:00",
       "coin": "BTC",
@@ -736,9 +749,9 @@
   ],
   "analytics": {
     "dayHigh": 86900.0,
-    "dayLow": 45755.0,
+    "dayLow": 44440.0,
     "sessionStart": 71922.0,
-    "totalBuyVolume": 620.0,
+    "totalBuyVolume": 640.0,
     "totalSellVolume": 549.0183161235616,
     "largestWin": 6.448915358196317,
     "largestLoss": -20.932743585785843,
@@ -765,8 +778,8 @@
       "totalPnl": 34.07613310423766
     },
     "DIP_BUY": {
-      "triggers": 11,
-      "totalUSD": 220.0
+      "triggers": 12,
+      "totalUSD": 240.0
     },
     "MOMENTUM": {
       "triggers": 0,
@@ -782,6 +795,6 @@
       "triggers": 2591
     },
     "runsWithNoTrade": 2591,
-    "totalRuns": 2634
+    "totalRuns": 2635
   }
 }

@@ -1,16 +1,15 @@
 {
   "coin": "ZEC",
-  "cash": 226.198711,
-  "holdings": 0.01540358,
-  "avgBuyPrice": 747.87829152,
+  "cash": 206.198711,
+  "holdings": 0.03943616,
+  "avgBuyPrice": 799.26660447,
   "realizedPnl": 137.71878480399477,
-  "totalFeesPaid": 24.488420138148747,
+  "totalFeesPaid": 24.540420138148747,
   "wins": 65,
   "totalSellTrades": 72,
-  "lastPrice": 917.28,
-  "lastUpdated": "2026-12-04T23:46:15.538184+00:00",
+  "lastPrice": 830.04,
+  "lastUpdated": "2026-12-05T06:07:18.707884+00:00",
   "priceHistory": [
-    1197.39,
     1238.27,
     1214.31,
     1175.33,
@@ -89,10 +88,10 @@
     700.91,
     901.77,
     898.49,
-    917.28
+    917.28,
+    830.04
   ],
   "priceTimestamps": [
-    "Nov 08 22:40",
     "Nov 09 01:58",
     "Nov 09 09:35",
     "Nov 09 20:06",
@@ -171,9 +170,23 @@
     "Dec 03 12:35",
     "Dec 04 08:09",
     "Dec 04 16:59",
-    "Dec 04 23:46"
+    "Dec 04 23:46",
+    "Dec 05 06:07"
   ],
   "trades": [
+    {
+      "ts": "2026-12-05T06:07:18.707884+00:00",
+      "coin": "ZEC",
+      "type": "BUY",
+      "coins": 0.02403258,
+      "price": 830.04,
+      "total": 20,
+      "fee": 0.052,
+      "pnl": null,
+      "cash": 206.1987,
+      "source": "BOT",
+      "reason": "DIP BUY"
+    },
     {
       "ts": "2026-12-04T16:59:22.530931+00:00",
       "coin": "ZEC",
@@ -1460,26 +1473,13 @@
       "cash": 107.9606,
       "source": "BOT",
       "reason": "MOMENTUM"
-    },
-    {
-      "ts": "2026-09-20T06:40:56.122925+00:00",
-      "coin": "ZEC",
-      "type": "BUY",
-      "coins": 0.0138548,
-      "price": 1439.79,
-      "total": 20,
-      "fee": 0.052,
-      "pnl": null,
-      "cash": 127.9606,
-      "source": "BOT",
-      "reason": "DIP BUY"
     }
   ],
   "analytics": {
     "dayHigh": 1682.35,
     "dayLow": 301.85,
     "sessionStart": 369.63,
-    "totalBuyVolume": 4640.0,
+    "totalBuyVolume": 4660.0,
     "totalSellVolume": 4766.198709919091,
     "largestWin": 22.852202129253754,
     "largestLoss": -66.33422176064829,
@@ -1506,8 +1506,8 @@
       "totalPnl": 415.88861422060177
     },
     "DIP_BUY": {
-      "triggers": 167,
-      "totalUSD": 3340.0
+      "triggers": 168,
+      "totalUSD": 3360.0
     },
     "MOMENTUM": {
       "triggers": 15,
@@ -1524,6 +1524,6 @@
       "triggers": 2330
     },
     "runsWithNoTrade": 2330,
-    "totalRuns": 2634
+    "totalRuns": 2635
   }
 }

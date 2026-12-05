@@ -10536,3 +10536,7 @@
 **[Dec 04 2026 23:46]** | SUI $0.5561 → STOP LOSS | Cash: $54.94 | Holdings: 0.000000 | Portfolio: $54.94 | P&L: $-45.0561 | Fees: $5.7141
 **[Dec 04 2026 23:46]** | SOL $57.8400 → HOLD | Cash: $12.50 | Holdings: 1.125196 | Portfolio: $77.58 | P&L: $-7.5023 | Fees: $4.7704
 **[Dec 04 2026 23:46]** | ZEC $917.2800 → HOLD | Cash: $226.20 | Holdings: 0.015404 | Portfolio: $240.33 | P&L: $137.7188 | Fees: $24.4884
+**[Dec 05 2026 06:07]** | BTC $44440.0000 → DIP BUY | Cash: $9.02 | Holdings: 0.001277 | Portfolio: $65.79 | P&L: $-24.5821 | Fees: $3.0952
+**[Dec 05 2026 06:07]** | SUI $0.5612 → INITIAL ENTRY | Cash: $34.94 | Holdings: 35.544247 | Portfolio: $54.89 | P&L: $-45.0561 | Fees: $5.7661
+**[Dec 05 2026 06:07]** | SOL $57.1900 → HOLD | Cash: $12.50 | Holdings: 1.125196 | Portfolio: $76.85 | P&L: $-7.5023 | Fees: $4.7704
+**[Dec 05 2026 06:07]** | ZEC $830.0400 → DIP BUY | Cash: $206.20 | Holdings: 0.039436 | Portfolio: $238.93 | P&L: $137.7188 | Fees: $24.5404

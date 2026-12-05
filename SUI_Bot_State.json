@@ -1,16 +1,15 @@
 {
   "coin": "SUI",
-  "cash": 54.943949,
-  "holdings": 0.0,
-  "avgBuyPrice": 0.0,
+  "cash": 34.943949,
+  "holdings": 35.54424678,
+  "avgBuyPrice": 0.56267897,
   "realizedPnl": -45.05605062799476,
-  "totalFeesPaid": 5.714139829438187,
+  "totalFeesPaid": 5.7661398294381865,
   "wins": 20,
   "totalSellTrades": 26,
-  "lastPrice": 0.556135,
-  "lastUpdated": "2026-12-04T23:46:15.536039+00:00",
+  "lastPrice": 0.561216,
+  "lastUpdated": "2026-12-05T06:07:18.704923+00:00",
   "priceHistory": [
-    0.816496,
     0.838809,
     0.825562,
     0.849925,
@@ -89,10 +88,10 @@
     0.603686,
     0.632299,
     0.622626,
-    0.556135
+    0.556135,
+    0.561216
   ],
   "priceTimestamps": [
-    "Nov 08 22:40",
     "Nov 09 01:58",
     "Nov 09 09:35",
     "Nov 09 20:06",
@@ -171,9 +170,23 @@
     "Dec 03 12:35",
     "Dec 04 08:09",
     "Dec 04 16:59",
-    "Dec 04 23:46"
+    "Dec 04 23:46",
+    "Dec 05 06:07"
   ],
   "trades": [
+    {
+      "ts": "2026-12-05T06:07:18.704923+00:00",
+      "coin": "SUI",
+      "type": "BUY",
+      "coins": 35.54424678,
+      "price": 0.561216,
+      "total": 20,
+      "fee": 0.052,
+      "pnl": null,
+      "cash": 34.9439,
+      "source": "BOT",
+      "reason": "INITIAL ENTRY"
+    },
     {
       "ts": "2026-12-04T23:46:15.536039+00:00",
       "coin": "SUI",
@@ -1245,7 +1258,7 @@
     "dayHigh": 1.38,
     "dayLow": 0.556135,
     "sessionStart": 0.928196,
-    "totalBuyVolume": 1120.0,
+    "totalBuyVolume": 1140.0,
     "totalSellVolume": 1074.9439484160202,
     "largestWin": 7.323973522530473,
     "largestLoss": -22.439570899437115,
@@ -1256,8 +1269,8 @@
   },
   "ruleStats": {
     "INITIAL_ENTRY": {
-      "triggers": 6,
-      "totalUSD": 120.0
+      "triggers": 7,
+      "totalUSD": 140.0
     },
     "STOP_LOSS": {
       "triggers": 6,
@@ -1289,6 +1302,6 @@
       "triggers": 2552
     },
     "runsWithNoTrade": 2552,
-    "totalRuns": 2634
+    "totalRuns": 2635
   }
 }
