@@ -1,16 +1,15 @@
 {
   "coin": "SOL",
-  "cash": 54.222571,
-  "holdings": 0.3501492,
-  "avgBuyPrice": 57.11850812,
+  "cash": 34.222571,
+  "holdings": 0.67466522,
+  "avgBuyPrice": 59.28866421,
   "realizedPnl": -25.77742802702555,
-  "totalFeesPaid": 4.98331049200015,
+  "totalFeesPaid": 5.03531049200015,
   "wins": 16,
   "totalSellTrades": 20,
-  "lastPrice": 62.12,
-  "lastUpdated": "2026-12-06T20:48:07.212187+00:00",
+  "lastPrice": 61.47,
+  "lastUpdated": "2026-12-07T02:15:18.124090+00:00",
   "priceHistory": [
-    82.4,
     82.83,
     83.17,
     83.48,
@@ -89,10 +88,10 @@
     56.97,
     59.33,
     60.34,
-    62.12
+    62.12,
+    61.47
   ],
   "priceTimestamps": [
-    "Nov 10 18:07",
     "Nov 10 23:20",
     "Nov 11 02:54",
     "Nov 11 10:21",
@@ -171,9 +170,23 @@
     "Dec 05 22:28",
     "Dec 06 03:24",
     "Dec 06 12:21",
-    "Dec 06 20:48"
+    "Dec 06 20:48",
+    "Dec 07 02:15"
   ],
   "trades": [
+    {
+      "ts": "2026-12-07T02:15:18.124090+00:00",
+      "coin": "SOL",
+      "type": "BUY",
+      "coins": 0.32451602,
+      "price": 61.47,
+      "total": 20,
+      "fee": 0.052,
+      "pnl": null,
+      "cash": 34.2226,
+      "source": "BOT",
+      "reason": "DIP BUY"
+    },
     {
       "ts": "2026-12-05T22:28:06.485297+00:00",
       "coin": "SOL",
@@ -1076,7 +1089,7 @@
     "dayHigh": 124.01,
     "dayLow": 55.0,
     "sessionStart": 83.21,
-    "totalBuyVolume": 980.0,
+    "totalBuyVolume": 1000.0,
     "totalSellVolume": 934.2225710465198,
     "largestWin": 9.62165851773544,
     "largestLoss": -28.4761463443363,
@@ -1103,8 +1116,8 @@
       "totalPnl": 65.21379286012814
     },
     "DIP_BUY": {
-      "triggers": 21,
-      "totalUSD": 420.0
+      "triggers": 22,
+      "totalUSD": 440.0
     },
     "MOMENTUM": {
       "triggers": 0,
@@ -1120,6 +1133,6 @@
       "triggers": 2571
     },
     "runsWithNoTrade": 2571,
-    "totalRuns": 2640
+    "totalRuns": 2641
   }
 }
