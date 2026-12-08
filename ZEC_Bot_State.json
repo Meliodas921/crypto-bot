@@ -1,16 +1,15 @@
 {
   "coin": "ZEC",
-  "cash": 66.198711,
-  "holdings": 0.21638582,
-  "avgBuyPrice": 792.65823275,
+  "cash": 46.198711,
+  "holdings": 0.24228592,
+  "avgBuyPrice": 790.47102547,
   "realizedPnl": 137.71878480399477,
-  "totalFeesPaid": 24.904420138148744,
+  "totalFeesPaid": 24.956420138148744,
   "wins": 65,
   "totalSellTrades": 72,
-  "lastPrice": 760.2,
-  "lastUpdated": "2026-12-08T12:07:02.364604+00:00",
+  "lastPrice": 770.19,
+  "lastUpdated": "2026-12-08T23:31:19.704809+00:00",
   "priceHistory": [
-    1008.65,
     984.86,
     988.71,
     963.5,
@@ -89,10 +88,10 @@
     813.35,
     796.8,
     741.79,
-    760.2
+    760.2,
+    770.19
   ],
   "priceTimestamps": [
-    "Nov 11 17:58",
     "Nov 12 00:28",
     "Nov 12 07:36",
     "Nov 12 16:16",
@@ -171,9 +170,23 @@
     "Dec 07 02:15",
     "Dec 07 11:53",
     "Dec 08 01:18",
-    "Dec 08 12:07"
+    "Dec 08 12:07",
+    "Dec 08 23:31"
   ],
   "trades": [
+    {
+      "ts": "2026-12-08T23:31:19.704809+00:00",
+      "coin": "ZEC",
+      "type": "BUY",
+      "coins": 0.0259001,
+      "price": 770.19,
+      "total": 20,
+      "fee": 0.052,
+      "pnl": null,
+      "cash": 46.1987,
+      "source": "BOT",
+      "reason": "MOMENTUM"
+    },
     {
       "ts": "2026-12-08T12:07:02.364604+00:00",
       "coin": "ZEC",
@@ -1460,26 +1473,13 @@
       "cash": 313.0875,
       "source": "BOT",
       "reason": "TAKE PROFIT"
-    },
-    {
-      "ts": "2026-09-27T00:21:40.534222+00:00",
-      "coin": "ZEC",
-      "type": "SELL",
-      "coins": 0.04700092,
-      "price": 1643.89,
-      "total": 77.0635,
-      "fee": 0.200887,
-      "pnl": 7.337926,
-      "cash": 282.1901,
-      "source": "BOT",
-      "reason": "TAKE PROFIT"
     }
   ],
   "analytics": {
     "dayHigh": 1682.35,
     "dayLow": 301.85,
     "sessionStart": 369.63,
-    "totalBuyVolume": 4800.0,
+    "totalBuyVolume": 4820.0,
     "totalSellVolume": 4766.198709919091,
     "largestWin": 22.852202129253754,
     "largestLoss": -66.33422176064829,
@@ -1510,11 +1510,11 @@
       "totalUSD": 3480.0
     },
     "MOMENTUM": {
-      "triggers": 16,
+      "triggers": 17,
       "wins": 0,
       "losses": 0,
       "totalPnl": 0.0,
-      "totalUSD": 320.0
+      "totalUSD": 340.0
     },
     "RELOAD": {
       "triggers": 42,
@@ -1524,6 +1524,6 @@
       "triggers": 2332
     },
     "runsWithNoTrade": 2332,
-    "totalRuns": 2644
+    "totalRuns": 2645
   }
 }
