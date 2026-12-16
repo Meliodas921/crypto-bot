@@ -1,16 +1,15 @@
 {
   "coin": "ZEC",
-  "cash": 188.180674,
-  "holdings": 0.0,
-  "avgBuyPrice": 0.0,
+  "cash": 168.180674,
+  "holdings": 0.03250872,
+  "avgBuyPrice": 615.21957088,
   "realizedPnl": 88.18074728213378,
-  "totalFeesPaid": 25.534806645774164,
+  "totalFeesPaid": 25.586806645774164,
   "wins": 65,
   "totalSellTrades": 73,
-  "lastPrice": 618.93,
-  "lastUpdated": "2026-12-15T23:50:29.992532+00:00",
+  "lastPrice": 613.62,
+  "lastUpdated": "2026-12-16T11:02:33.433841+00:00",
   "priceHistory": [
-    829.99,
     858.87,
     892.07,
     892.82,
@@ -89,10 +88,10 @@
     724.37,
     717.18,
     629.63,
-    618.93
+    618.93,
+    613.62
   ],
   "priceTimestamps": [
-    "Nov 14 21:06",
     "Nov 15 01:01",
     "Nov 15 07:50",
     "Nov 15 15:21",
@@ -171,9 +170,23 @@
     "Dec 13 17:39",
     "Dec 14 07:10",
     "Dec 15 03:36",
-    "Dec 15 23:50"
+    "Dec 15 23:50",
+    "Dec 16 11:02"
   ],
   "trades": [
+    {
+      "ts": "2026-12-16T11:02:33.433841+00:00",
+      "coin": "ZEC",
+      "type": "BUY",
+      "coins": 0.03250872,
+      "price": 613.62,
+      "total": 20,
+      "fee": 0.052,
+      "pnl": null,
+      "cash": 168.1807,
+      "source": "BOT",
+      "reason": "INITIAL ENTRY"
+    },
     {
       "ts": "2026-12-15T23:50:29.992532+00:00",
       "coin": "ZEC",
@@ -1460,26 +1473,13 @@
       "cash": 265.5874,
       "source": "BOT",
       "reason": "DIP BUY"
-    },
-    {
-      "ts": "2026-09-27T22:26:41.894674+00:00",
-      "coin": "ZEC",
-      "type": "BUY",
-      "coins": 0.01250643,
-      "price": 1595.02,
-      "total": 20,
-      "fee": 0.052,
-      "pnl": null,
-      "cash": 285.5874,
-      "source": "BOT",
-      "reason": "DIP BUY"
     }
   ],
   "analytics": {
     "dayHigh": 1682.35,
     "dayLow": 301.85,
     "sessionStart": 369.63,
-    "totalBuyVolume": 4860.0,
+    "totalBuyVolume": 4880.0,
     "totalSellVolume": 4948.180672498165,
     "largestWin": 22.852202129253754,
     "largestLoss": -66.33422176064829,
@@ -1490,8 +1490,8 @@
   },
   "ruleStats": {
     "INITIAL_ENTRY": {
-      "triggers": 8,
-      "totalUSD": 160.0
+      "triggers": 9,
+      "totalUSD": 180.0
     },
     "STOP_LOSS": {
       "triggers": 8,
@@ -1524,6 +1524,6 @@
       "triggers": 2340
     },
     "runsWithNoTrade": 2340,
-    "totalRuns": 2656
+    "totalRuns": 2657
   }
 }
