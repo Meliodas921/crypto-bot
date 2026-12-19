@@ -1,16 +1,15 @@
 {
   "coin": "SUI",
-  "cash": 41.538832,
-  "holdings": 29.15971302,
+  "cash": 52.310315,
+  "holdings": 11.66388521,
   "avgBuyPrice": 0.54870225,
-  "realizedPnl": -42.46116759012098,
-  "totalFeesPaid": 5.887466775948395,
-  "wins": 21,
-  "totalSellTrades": 27,
-  "lastPrice": 0.609613,
-  "lastUpdated": "2026-12-19T02:26:49.882452+00:00",
+  "realizedPnl": -41.289684383405145,
+  "totalFeesPaid": 5.915545637549768,
+  "wins": 22,
+  "totalSellTrades": 28,
+  "lastPrice": 0.617265,
+  "lastUpdated": "2026-12-19T08:21:42.933852+00:00",
   "priceHistory": [
-    0.735417,
     0.708166,
     0.714357,
     0.724514,
@@ -89,10 +88,10 @@
     0.56004,
     0.569535,
     0.587334,
-    0.609613
+    0.609613,
+    0.617265
   ],
   "priceTimestamps": [
-    "Nov 18 07:56",
     "Nov 18 17:01",
     "Nov 18 23:22",
     "Nov 19 04:21",
@@ -171,9 +170,23 @@
     "Dec 18 08:36",
     "Dec 18 15:20",
     "Dec 18 23:24",
-    "Dec 19 02:26"
+    "Dec 19 02:26",
+    "Dec 19 08:21"
   ],
   "trades": [
+    {
+      "ts": "2026-12-19T08:21:42.933852+00:00",
+      "coin": "SUI",
+      "type": "SELL",
+      "coins": 17.49582781,
+      "price": 0.617265,
+      "total": 10.7715,
+      "fee": 0.028079,
+      "pnl": 1.171483,
+      "cash": 52.3103,
+      "source": "BOT",
+      "reason": "TAKE PROFIT"
+    },
     {
       "ts": "2026-12-19T02:26:49.882452+00:00",
       "coin": "SUI",
@@ -1285,10 +1298,10 @@
     "dayLow": 0.524405,
     "sessionStart": 0.928196,
     "totalBuyVolume": 1160.0,
-    "totalSellVolume": 1101.5388316657443,
+    "totalSellVolume": 1112.310314958517,
     "largestWin": 7.323973522530473,
     "largestLoss": -22.439570899437115,
-    "consecutiveWins": 1,
+    "consecutiveWins": 2,
     "consecutiveLosses": 0,
     "dailySnapshots": [],
     "strategyAlerts": []
@@ -1305,10 +1318,10 @@
       "totalPnl": -113.43638308862205
     },
     "TAKE_PROFIT": {
-      "triggers": 21,
-      "wins": 21,
+      "triggers": 22,
+      "wins": 22,
       "losses": 0,
-      "totalPnl": 70.9752154985011
+      "totalPnl": 72.14669870521693
     },
     "DIP_BUY": {
       "triggers": 32,
@@ -1328,6 +1341,6 @@
       "triggers": 2583
     },
     "runsWithNoTrade": 2583,
-    "totalRuns": 2668
+    "totalRuns": 2669
   }
 }
