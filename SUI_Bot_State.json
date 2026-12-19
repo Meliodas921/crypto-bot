@@ -1,16 +1,15 @@
 {
   "coin": "SUI",
-  "cash": 32.310315,
-  "holdings": 44.45287227,
-  "avgBuyPrice": 0.59388738,
+  "cash": 12.310315,
+  "holdings": 77.77573722,
+  "avgBuyPrice": 0.59658708,
   "realizedPnl": -41.289684383405145,
-  "totalFeesPaid": 5.967545637549768,
+  "totalFeesPaid": 6.019545637549768,
   "wins": 22,
   "totalSellTrades": 28,
-  "lastPrice": 0.608375,
-  "lastUpdated": "2026-12-19T14:27:14.648742+00:00",
+  "lastPrice": 0.598628,
+  "lastUpdated": "2026-12-19T18:40:57.557077+00:00",
   "priceHistory": [
-    0.714357,
     0.724514,
     0.730772,
     0.701006,
@@ -89,10 +88,10 @@
     0.587334,
     0.609613,
     0.617265,
-    0.608375
+    0.608375,
+    0.598628
   ],
   "priceTimestamps": [
-    "Nov 18 23:22",
     "Nov 19 04:21",
     "Nov 19 13:42",
     "Nov 19 21:49",
@@ -171,9 +170,23 @@
     "Dec 18 23:24",
     "Dec 19 02:26",
     "Dec 19 08:21",
-    "Dec 19 14:27"
+    "Dec 19 14:27",
+    "Dec 19 18:40"
   ],
   "trades": [
+    {
+      "ts": "2026-12-19T18:40:57.557077+00:00",
+      "coin": "SUI",
+      "type": "BUY",
+      "coins": 33.32286495,
+      "price": 0.598628,
+      "total": 20,
+      "fee": 0.052,
+      "pnl": null,
+      "cash": 12.3103,
+      "source": "BOT",
+      "reason": "DIP BUY"
+    },
     {
       "ts": "2026-12-19T14:27:14.648742+00:00",
       "coin": "SUI",
@@ -1310,7 +1323,7 @@
     "dayHigh": 1.38,
     "dayLow": 0.524405,
     "sessionStart": 0.928196,
-    "totalBuyVolume": 1180.0,
+    "totalBuyVolume": 1200.0,
     "totalSellVolume": 1112.310314958517,
     "largestWin": 7.323973522530473,
     "largestLoss": -22.439570899437115,
@@ -1337,8 +1350,8 @@
       "totalPnl": 72.14669870521693
     },
     "DIP_BUY": {
-      "triggers": 33,
-      "totalUSD": 660.0
+      "triggers": 34,
+      "totalUSD": 680.0
     },
     "MOMENTUM": {
       "triggers": 0,
@@ -1354,6 +1367,6 @@
       "triggers": 2583
     },
     "runsWithNoTrade": 2583,
-    "totalRuns": 2670
+    "totalRuns": 2671
   }
 }
