@@ -1,16 +1,15 @@
 {
   "coin": "ZEC",
-  "cash": 61.425505,
-  "holdings": 0.19417952,
-  "avgBuyPrice": 659.18382843,
+  "cash": 41.425505,
+  "holdings": 0.2238857,
+  "avgBuyPrice": 661.05158291,
   "realizedPnl": 89.42557749090435,
-  "totalFeesPaid": 25.933332973968753,
+  "totalFeesPaid": 25.985332973968752,
   "wins": 66,
   "totalSellTrades": 74,
-  "lastPrice": 671.13,
-  "lastUpdated": "2026-12-20T15:50:58.639822+00:00",
+  "lastPrice": 671.51,
+  "lastUpdated": "2026-12-20T19:46:58.763948+00:00",
   "priceHistory": [
-    779.95,
     751.98,
     732.04,
     789.0,
@@ -89,10 +88,10 @@
     677.99,
     660.66,
     669.62,
-    671.13
+    671.13,
+    671.51
   ],
   "priceTimestamps": [
-    "Nov 20 18:57",
     "Nov 21 00:41",
     "Nov 21 07:43",
     "Nov 21 15:38",
@@ -171,9 +170,23 @@
     "Dec 20 00:02",
     "Dec 20 04:58",
     "Dec 20 10:41",
-    "Dec 20 15:50"
+    "Dec 20 15:50",
+    "Dec 20 19:46"
   ],
   "trades": [
+    {
+      "ts": "2026-12-20T19:46:58.763948+00:00",
+      "coin": "ZEC",
+      "type": "BUY",
+      "coins": 0.02970618,
+      "price": 671.51,
+      "total": 20,
+      "fee": 0.052,
+      "pnl": null,
+      "cash": 41.4255,
+      "source": "BOT",
+      "reason": "RELOAD"
+    },
     {
       "ts": "2026-12-20T04:58:12.486827+00:00",
       "coin": "ZEC",
@@ -1460,26 +1473,13 @@
       "cash": 105.5874,
       "source": "BOT",
       "reason": "DIP BUY"
-    },
-    {
-      "ts": "2026-10-01T02:19:19.375050+00:00",
-      "coin": "ZEC",
-      "type": "BUY",
-      "coins": 0.01407922,
-      "price": 1416.84,
-      "total": 20,
-      "fee": 0.052,
-      "pnl": null,
-      "cash": 125.5874,
-      "source": "BOT",
-      "reason": "DIP BUY"
     }
   ],
   "analytics": {
     "dayHigh": 1682.35,
     "dayLow": 301.85,
     "sessionStart": 369.63,
-    "totalBuyVolume": 5000.0,
+    "totalBuyVolume": 5020.0,
     "totalSellVolume": 4961.42550316789,
     "largestWin": 22.852202129253754,
     "largestLoss": -66.33422176064829,
@@ -1517,13 +1517,13 @@
       "totalUSD": 340.0
     },
     "RELOAD": {
-      "triggers": 43,
-      "totalUSD": 860.0
+      "triggers": 44,
+      "totalUSD": 880.0
     },
     "HOLD": {
       "triggers": 2352
     },
     "runsWithNoTrade": 2352,
-    "totalRuns": 2676
+    "totalRuns": 2677
   }
 }
