@@ -1,16 +1,15 @@
 {
   "coin": "ZEC",
-  "cash": 1.425505,
-  "holdings": 0.2850298,
+  "cash": 130.457333,
+  "holdings": 0.11401192,
   "avgBuyPrice": 659.58013778,
-  "realizedPnl": 89.42557749090435,
-  "totalFeesPaid": 26.08933297396875,
-  "wins": 66,
-  "totalSellTrades": 74,
-  "lastPrice": 724.08,
-  "lastUpdated": "2026-12-22T20:52:34.546884+00:00",
+  "realizedPnl": 105.65740886014835,
+  "totalFeesPaid": 26.425690256281232,
+  "wins": 67,
+  "totalSellTrades": 75,
+  "lastPrice": 756.46,
+  "lastUpdated": "2026-12-23T01:02:24.086728+00:00",
   "priceHistory": [
-    777.55,
     788.71,
     772.02,
     764.01,
@@ -89,10 +88,10 @@
     608.91,
     599.23,
     607.91,
-    724.08
+    724.08,
+    756.46
   ],
   "priceTimestamps": [
-    "Nov 23 02:44",
     "Nov 23 11:19",
     "Nov 23 22:49",
     "Nov 24 06:45",
@@ -171,9 +170,23 @@
     "Dec 22 01:00",
     "Dec 22 07:28",
     "Dec 22 15:14",
-    "Dec 22 20:52"
+    "Dec 22 20:52",
+    "Dec 23 01:02"
   ],
   "trades": [
+    {
+      "ts": "2026-12-23T01:02:24.086728+00:00",
+      "coin": "ZEC",
+      "type": "SELL",
+      "coins": 0.17101788,
+      "price": 756.46,
+      "total": 129.0318,
+      "fee": 0.336357,
+      "pnl": 16.231831,
+      "cash": 130.4573,
+      "source": "BOT",
+      "reason": "TAKE PROFIT"
+    },
     {
       "ts": "2026-12-21T08:52:19.349056+00:00",
       "coin": "ZEC",
@@ -1460,19 +1473,6 @@
       "cash": 45.5874,
       "source": "BOT",
       "reason": "DIP BUY"
-    },
-    {
-      "ts": "2026-10-02T06:55:30.076974+00:00",
-      "coin": "ZEC",
-      "type": "BUY",
-      "coins": 0.01443405,
-      "price": 1382.01,
-      "total": 20,
-      "fee": 0.052,
-      "pnl": null,
-      "cash": 65.5874,
-      "source": "BOT",
-      "reason": "MOMENTUM"
     }
   ],
   "analytics": {
@@ -1480,10 +1480,10 @@
     "dayLow": 301.85,
     "sessionStart": 369.63,
     "totalBuyVolume": 5060.0,
-    "totalSellVolume": 4961.42550316789,
+    "totalSellVolume": 5090.4573313903775,
     "largestWin": 22.852202129253754,
     "largestLoss": -66.33422176064829,
-    "consecutiveWins": 1,
+    "consecutiveWins": 2,
     "consecutiveLosses": 0,
     "dailySnapshots": [],
     "strategyAlerts": []
@@ -1500,10 +1500,10 @@
       "totalPnl": -327.7078669384678
     },
     "TAKE_PROFIT": {
-      "triggers": 66,
-      "wins": 66,
+      "triggers": 67,
+      "wins": 67,
       "losses": 0,
-      "totalPnl": 417.13344442937233
+      "totalPnl": 433.3652757986163
     },
     "DIP_BUY": {
       "triggers": 183,
@@ -1524,6 +1524,6 @@
       "triggers": 2358
     },
     "runsWithNoTrade": 2358,
-    "totalRuns": 2685
+    "totalRuns": 2686
   }
 }
